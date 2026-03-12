@@ -1,6 +1,7 @@
 {
     "name": "phpantastic/coding-standard",
     "description": "PHPantastic coding standard",
+    "type": "phpcodesniffer-standard",
     "license": "MIT",
     "keywords": [
         "coding standard"
